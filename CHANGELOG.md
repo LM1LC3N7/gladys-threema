@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of Threema (with its trademark notice)
@@ -38,6 +40,7 @@ the notes of the version's GitHub Release.
   try, one request at a time, a pause after a rate limit or a server error,
   a refused ID or secret never used again by itself.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-threema/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-threema/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-threema/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-threema/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-threema/releases/tag/v0.1.1
