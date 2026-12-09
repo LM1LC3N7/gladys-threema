@@ -34,5 +34,4 @@ Open points and decisions: [TODO.md](TODO.md).
 
 Apache-2.0 ([LICENSE](LICENSE)). The Threema Gateway API is called as
 documented; no third-party code: see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Threema is a trademark of
-Threema GmbH.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Threema and its logo are trademarks of Threema AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Threema AG.

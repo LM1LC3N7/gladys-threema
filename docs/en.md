@@ -87,3 +87,5 @@ limit reached, no credits, network.
 
 The messages go through the Threema servers (Switzerland). What Threema does with them falls under the terms of
 its Gateway service.
+
+Threema and its logo are trademarks of Threema AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Threema AG.

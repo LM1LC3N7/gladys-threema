@@ -82,3 +82,4 @@
 - **Masks**: an ID shows its first 2 characters, a phone number its last 2
   digits, an e-mail address its first character; never more, in logs,
   statuses or errors.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = https://threema.com/assets/company/logo/dark/threema_logo_bw.svg (header of threema.com, unmodified); press page https://threema.com/en/press has no logo rule. Owner read in the footer: Threema AG (replaces the unread "Threema GmbH").

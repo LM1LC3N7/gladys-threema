@@ -93,3 +93,5 @@ plafond atteint, plus de crédits, réseau.
 
 Les messages passent par les serveurs de Threema (Suisse). Ce que Threema en fait relève de ses conditions du
 service Gateway.
+
+Threema et son logo sont des marques de Threema AG. Cette intégration est non officielle, sans lien avec Threema AG ni approuvée par Threema AG.
